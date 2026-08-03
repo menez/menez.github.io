@@ -66,13 +66,18 @@
       color: #000;
     }
 
+    /* Hover durumunda ikonların renk değişimi için filtre */
+    .app-link:hover .platform-icon {
+      filter: brightness(0);
+    }
+
     .app-separator {
       height: 30px;
       width: 1px;
       background: #555;
     }
 
-    .android-icon {
+    .platform-icon {
       width: 20px;
       height: 20px;
     }
@@ -81,6 +86,18 @@
       margin-top: 50px;
       font-size: 0.9rem;
       color: #777;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    footer a {
+      color: #00ffcc;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
@@ -90,35 +107,39 @@
 
   <div class="apps">
     <a class="app-link" href="https://play.google.com/store/apps/details?id=com.menez.kpss_atak" title="KPSS Atak">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" class="android-icon" alt="android" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" class="platform-icon" alt="android" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" class="platform-icon" alt="ios" style="filter: invert(1);" />
       KPSS Atak
     </a>
     <div class="app-separator"></div>
 
     <a class="app-link" href="https://play.google.com/store/apps/details?id=com.menez.ags_atak" title="AGS Atak">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" class="android-icon" alt="android" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" class="platform-icon" alt="android" />
       AGS Atak
     </a>
     <div class="app-separator"></div>
 
     <a class="app-link" href="https://play.google.com/store/apps/details?id=com.menez.kuantum_cevap" target="_blank">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" class="android-icon" alt="android" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" class="platform-icon" alt="android" />
       Vibrana
     </a>
     <div class="app-separator"></div>
+
     <a class="app-link" href="https://play.google.com/store/apps/details?id=com.menez.wordiva" target="_blank">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" class="android-icon" alt="android" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" class="platform-icon" alt="android" />
       Wordiva
     </a>
     <div class="app-separator"></div>
+
     <a class="app-link" href="#" title="Yakında">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" class="android-icon" alt="android" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" class="platform-icon" alt="android" />
       Soulence
     </a>
   </div>
 
   <footer>
-    © 2025 yenibirivar. Tüm hakları saklıdır.
+    <div>Destek için: <a href="mailto:info@yenibirvar.com">info@yenibirvar.com</a></div>
+    <div>© 2025 yenibirivar. Tüm hakları saklıdır.</div>
   </footer>
 </body>
 </html>
